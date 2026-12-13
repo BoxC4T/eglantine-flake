@@ -12,11 +12,11 @@
 
     eglantine = pkgs.appimageTools.wrapType2 {
       pname = "eglantine";
-      version = "v1.0.1";
+      version = "daily-20261213";
 
       src = pkgs.fetchurl {
-        url = "https://github.com/Eglantine-Community/Eglantine/releases/download/v1.0.1/eglantine-linux-x86_64-pgo.AppImage";
-        hash = "sha256-xGB1si++rd1efldNhmrFHmnx8zRX/yADzeTq/ENGS40=";
+        url = "https://github.com/Eglantine-Community/Eglantine/releases/download/daily-20261213/eglantine_daily-20261213_linux-x86_64-pgo.AppImage";
+        hash = "sha256-VMXz3prFwz2BXu/Nqxtcu1mVlE+H8K7Q1OfWBWvk5Ak=";
       };
       extraPkgs = pkgs:
         with pkgs; [
